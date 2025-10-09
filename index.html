@@ -87,7 +87,7 @@
 
 <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.js"></script>
 <script>
-const MAX_DIGITOS = 4;
+const MAX_DIGITOS = 6;
 ["claveOp","tokenOp","claveAdm","tokenAdm"].forEach(id=>{
   const input = document.getElementById(id);
   input.addEventListener("input", () => {
@@ -147,4 +147,5 @@ document.getElementById('generate').onclick = () => {
 </script>
 </body>
 </html>
+
 
