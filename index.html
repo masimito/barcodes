@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="utf-8" />
-<title>Credenciales jerárquicas</title>
+<title>ENLA 2025 - GENERADOR DE CÓDIGOS DE BARRAS</title>
 <style>
   body{font-family: Arial, sans-serif; padding:20px}
   form {
@@ -63,16 +63,16 @@
 
 <form id="form">
   <label for="claveAdm">Clave Administrador:</label>
-  <input id="claveAdm" type="text" maxlength="4">
+  <input id="claveAdm" type="text" maxlength="6">
 
   <label for="tokenAdm">Token Administrador:</label>
-  <input id="tokenAdm" type="text" maxlength="4">
+  <input id="tokenAdm" type="text" maxlength="6">
 
   <label for="claveOp">Clave Operador:</label>
-  <input id="claveOp" type="text" maxlength="4">
+  <input id="claveOp" type="text" maxlength="6">
 
   <label for="tokenOp">Token Operador:</label>
-  <input id="tokenOp" type="text" maxlength="4">
+  <input id="tokenOp" type="text" maxlength="6">
 
   <label for="filas">¿Cuántas filas generar? (máx. 5)</label>
   <select id="filas">
@@ -147,3 +147,4 @@ document.getElementById('generate').onclick = () => {
 </script>
 </body>
 </html>
+
